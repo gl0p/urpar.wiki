@@ -1,1 +1,1 @@
-Welcome to the urpar wiki!
+Welcome to the faqr wiki!
